@@ -1,28 +1,6 @@
 {
-  "updated": "2026-12-22T16:58:09",
+  "updated": "2026-12-22T21:48:37",
   "events": {
-    "291592": {
-      "id": "291592",
-      "film": "Duna: část třetí",
-      "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
-      "cinema": "Praha Flora, OC FLORA",
-      "cinemaId": "1052",
-      "datetime": "2026-12-22T19:00:00",
-      "auditorium": "IMAX VOLVO",
-      "attrs": [
-        "12-plus",
-        "2d",
-        "70-mm",
-        "action",
-        "adventure",
-        "drama",
-        "first-subbed-lang-cs",
-        "sci-fi",
-        "subbed"
-      ],
-      "booking": "https://tickets.cinemacity.cz/order/291592",
-      "soldOut": false
-    },
     "291593": {
       "id": "291593",
       "film": "Duna: část třetí",
