@@ -1,50 +1,6 @@
 {
-  "updated": "2027-01-02T10:21:53",
+  "updated": "2027-01-02T17:29:12",
   "events": {
-    "307402": {
-      "id": "307402",
-      "film": "Duna: část třetí",
-      "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
-      "cinema": "Praha Flora, OC FLORA",
-      "cinemaId": "1052",
-      "datetime": "2027-01-02T12:20:00",
-      "auditorium": "IMAX VOLVO",
-      "attrs": [
-        "12-plus",
-        "2d",
-        "70-mm",
-        "action",
-        "adventure",
-        "drama",
-        "first-subbed-lang-cs",
-        "sci-fi",
-        "subbed"
-      ],
-      "booking": "https://tickets.cinemacity.cz/order/307402",
-      "soldOut": false
-    },
-    "307403": {
-      "id": "307403",
-      "film": "Duna: část třetí",
-      "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
-      "cinema": "Praha Flora, OC FLORA",
-      "cinemaId": "1052",
-      "datetime": "2027-01-02T15:40:00",
-      "auditorium": "IMAX VOLVO",
-      "attrs": [
-        "12-plus",
-        "2d",
-        "70-mm",
-        "action",
-        "adventure",
-        "drama",
-        "first-subbed-lang-cs",
-        "sci-fi",
-        "subbed"
-      ],
-      "booking": "https://tickets.cinemacity.cz/order/307403",
-      "soldOut": false
-    },
     "307404": {
       "id": "307404",
       "film": "Duna: část třetí",
